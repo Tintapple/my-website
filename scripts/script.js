@@ -57,24 +57,24 @@ multi-line comment and is also ignored by the browser
 //Increment: (++) & Decrement (--): Quick +1 or -1 operations.
 //Concatenation and Template Literals:
     // Concatenation: a method for combining strings by adding them
-const userName='Sam';
-const userAge=16;
-const favSubject='Math';
+// const userName='Sam';
+// const userAge=16;
+// const favSubject='Math';
 
-//Method 1: Concatenation
-const message= "Hello, my name is " +userName+ " and I am " +userAge+ " years old. My favorite subject is " +favSubject+ ".";
-console.log(message);
+// //Method 1: Concatenation
+// const message= "Hello, my name is " +userName+ " and I am " +userAge+ " years old. My favorite subject is " +favSubject+ ".";
+// console.log(message);
 
-//Method 2: Template Literals
-const message2=`Hello, my name is ${userName} and I am ${userAge} years old. My favorite subject is ${favSubject}.`;
-console.log(message2);
+// //Method 2: Template Literals
+// const message2=`Hello, my name is ${userName} and I am ${userAge} years old. My favorite subject is ${favSubject}.`;
+// console.log(message2);
 
-// multi line string without \n
-const bio=`
-=== USER PROFILE ===
-    name: ${userName}
-    age: ${userAge}`
-console.log(bio);
+// // multi line string without \n
+// const bio=`
+// === USER PROFILE ===
+//     name: ${userName}
+//     age: ${userAge}`
+// console.log(bio);
 
 //Prompt
 //Bill and Tip Calculator
@@ -83,3 +83,37 @@ console.log(bio);
 // tipAmount=(bill*tip)/100;
 // totalAmount=bill+tipAmount
 // console.log(totalAmount)
+
+// JavaScript functions//
+// Standard Functions
+
+
+// Temp Converter
+const temp_converter = (tempf)=>{
+    const math=(tempf-32)*(5/9)
+    return math}
+
+const convert_temp1=temp_converter(212)
+const convert_temp2=temp_converter(68)
+console.log('The converted temperature is: '+convert_temp1+'°C')
+console.log('The converted temperature is: '+convert_temp2+'°C')
+
+// Distance Convertor
+const milesToKm = (miles) => {
+    const math=miles*1.609
+    return math
+}
+const fiveMilesToKm=milesToKm(5)
+const twentySixPointTwoMilesToKm=milesToKm(26.2)
+console.log('5 miles is equal to: '+fiveMilesToKm+' km')
+console.log('26.2 miles is equal to: '+twentySixPointTwoMilesToKm+' km')
+
+// Shipping calc
+function calculateTotalCost(itemCost, shippingCost, taxRate){
+    const tax=itemCost*taxRate
+    const totalCost=itemCost+shippingCost+tax
+    return totalCost
+}
+
+const totalCost1=calculateTotalCost(50, 8, 0.06)
+console.log('The total cost is: $' + totalCost1.toFixed(2))
