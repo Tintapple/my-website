@@ -1,0 +1,66 @@
+.whole{
+    border:2px solid black;
+    padding:10px;
+    justify-items:center;
+}
+.u-box{
+    display:flex;
+    border:2px solid black;
+    flex-direction:column;
+    align-items:center;
+    justify-content:space-between;
+    width: 50%;
+    padding:10px;
+
+}
+.m-y-div{
+    display:flex;
+    border:2px solid black;
+    align-items:center;
+}
+.description{
+    display:flex;
+    width:90%
+}
+.b-box{
+    display:flex;
+    border:2px solid black;
+    padding:10px;
+    width:100%
+}
+.box-1{
+    display:flex;
+    border:2px solid black;
+    flex-direction:column;
+    justify-content:space-between;
+    width: 33%;
+    padding:10px;
+    align-items:center;
+}
+.free{
+    border:2px solid black;
+    padding:10px;
+    width:95%;
+    justify-items:center;
+    margin:10px;
+}
+.free-description{
+    display:flex;
+    border:2px solid black;
+    padding:10px;
+    width:95%;
+    margin:10px;
+}
+.free-button{
+    display:flex;
+    justify-content:center;
+    border:2px solid black;
+    width: 60%;
+    padding:10px;
+    margin:10px;
+}
+/* Fake toggle bar */
+.fa-toggle-on {
+    color: blue;
+    font-size: 30px;
+}
