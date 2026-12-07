@@ -2,6 +2,11 @@
     border:2px solid black;
     padding:10px;
     justify-items:center;
+    background-image: url(../Images/PlanPage_bg_image.jpeg);
+    background-size: cover;
+}
+p{
+    color:#202842;
 }
 .u-box{
     display:flex;
@@ -22,18 +27,30 @@
     display:flex;
     width:90%
 }
+/* Bottom boxes */
 .b-box{
     display:flex;
+    flex-direction:column;
+    justify-content:center;
     border:2px solid black;
     padding:10px;
     width:100%
+
 }
+.ghost{display:flex;
+    justify-content:space-between;
+    border:2px solid black;
+    padding:10px;
+    width:95%;
+    margin:10px;
+}
+/* Box1 */
 .box-1{
     display:flex;
     border:2px solid black;
     flex-direction:column;
     justify-content:space-between;
-    width: 33%;
+    width: 30%;
     padding:10px;
     align-items:center;
 }
@@ -59,8 +76,101 @@
     padding:10px;
     margin:10px;
 }
+/* Box2 */
+.box-2{
+    display:flex;
+    border:2px solid black;
+    flex-direction:column;
+    justify-content:space-between;
+    width: 30%;
+    padding:10px;
+    align-items:center;
+}
+.standard{
+    border:2px solid black;
+    padding:10px;
+    width:95%;
+    justify-items:center;
+    margin:10px;
+}
+.monthly-active{
+    display:flex;
+    border:2px solid black;
+    padding:10px;
+    width:95%;
+    margin:10px;
+}
+.request-box{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:95%;
+    border:2px solid black;
+    padding:10px;
+    margin:10px;
+}
+.standard-description{
+    display:flex;
+    border:2px solid black;
+    padding:10px;
+    width:95%;
+    margin:10px;
+}
+.standard-button{
+    display:flex;
+    justify-content:center;
+    border:2px solid black;
+    width: 60%;
+    padding:10px;
+    margin:10px;
+    background-color:  #4265e3;
+    color:white;
+}
+/* Box 3 */
+.box-3{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    width: 30%;
+    padding:10px;
+    align-items:center;
+}
+.Enterprise{
+    padding:10px;
+    width:95%;
+    justify-items:center;
+    margin:10px;
+}
+.enterprise-description{
+    display:flex;
+    padding:10px;
+    width:95%;
+    margin:10px;
+}
+.enterprise-button{
+    display:flex;
+    justify-content:center;
+    width: 60%;
+    padding:10px;
+    margin:10px;
+}
+/* Small Box */
+.ghost2{
+    display:flex;
+    justify-content:center;
+}
+.small-box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border:2px solid black;
+    padding:10px;
+    width:20%;
+    height: 5px;
+    margin:10px;
+}
 /* Fake toggle bar */
 .fa-toggle-on {
-    color: blue;
+    color: #4265e3;
     font-size: 30px;
 }
