@@ -89,31 +89,49 @@ multi-line comment and is also ignored by the browser
 
 
 // Temp Converter
-const temp_converter = (tempf)=>{
-    const math=(tempf-32)*(5/9)
-    return math}
+// const temp_converter = (tempf)=>{
+//     const math=(tempf-32)*(5/9)
+//     return math}
 
-const convert_temp1=temp_converter(212)
-const convert_temp2=temp_converter(68)
-console.log('The converted temperature is: '+convert_temp1+'°C')
-console.log('The converted temperature is: '+convert_temp2+'°C')
+// const convert_temp1=temp_converter(212)
+// const convert_temp2=temp_converter(68)
+// console.log('The converted temperature is: '+convert_temp1+'°C')
+// console.log('The converted temperature is: '+convert_temp2+'°C')
 
-// Distance Convertor
-const milesToKm = (miles) => {
-    const math=miles*1.609
-    return math
-}
-const fiveMilesToKm=milesToKm(5)
-const twentySixPointTwoMilesToKm=milesToKm(26.2)
-console.log('5 miles is equal to: '+fiveMilesToKm+' km')
-console.log('26.2 miles is equal to: '+twentySixPointTwoMilesToKm+' km')
+// // Distance Convertor
+// const milesToKm = (miles) => {
+//     const math=miles*1.609
+//     return math
+// }
+// const fiveMilesToKm=milesToKm(5)
+// const twentySixPointTwoMilesToKm=milesToKm(26.2)
+// console.log('5 miles is equal to: '+fiveMilesToKm+' km')
+// console.log('26.2 miles is equal to: '+twentySixPointTwoMilesToKm+' km')
 
-// Shipping calc
-function calculateTotalCost(itemCost, shippingCost, taxRate){
-    const tax=itemCost*taxRate
-    const totalCost=itemCost+shippingCost+tax
-    return totalCost
-}
+// // Shipping calc
+// function calculateTotalCost(itemCost, shippingCost, taxRate){
+//     const tax=itemCost*taxRate
+//     const totalCost=itemCost+shippingCost+tax
+//     return totalCost
+// }
 
-const totalCost1=calculateTotalCost(50, 8, 0.06)
-console.log('The total cost is: $' + totalCost1.toFixed(2))
+// const totalCost1=calculateTotalCost(50, 8, 0.06)
+// console.log('The total cost is: $' + totalCost1.toFixed(2))
+
+// Arrays=lists in python
+// To get the last index do length-1
+// .push=append
+myPlaylist=['song1','song2','song3','song4']
+console.log(myPlaylist)
+console.log(myPlaylist.length)
+console.log(myPlaylist[0])
+console.log(myPlaylist[2])
+console.log(myPlaylist[myPlaylist.length-1])
+myPlaylist.push('song5')
+myPlaylist.unshift('song0')
+console.log(myPlaylist)
+console.log(myPlaylist.length)
+removed=myPlaylist.pop()
+console.log(removed)
+myPlaylist[1]='new song'
+console.log(myPlaylist)
