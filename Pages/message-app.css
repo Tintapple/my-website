@@ -36,8 +36,23 @@
     padding:2%;
     border-radius: 25%;
 }
-.filler{
-    width:20px;
-    border: 2px solid black;
-    align-items: flex-end;
+.unread{
+    display: flex;
+    margin-left: auto;
+    font-size: 10px;
+    color: purple
+}
+.name{
+    margin: 0;
+}
+.compose{
+    display: flex;
+    width:100%;
+    bottom:15%;
+    margin-top: auto;
+    justify-content: flex-end;
+    position: fixed;
+    font-size: 50px;
+    color: rgb(43, 68, 124);
+
 }
