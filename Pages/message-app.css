@@ -3,6 +3,14 @@
     flex-direction: column;
     align-items: center;
 }
+.messages{
+    width: 80%;
+    display:flex;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
 .mess-bar{
     display: flex;
     flex-direction: row;
@@ -19,10 +27,14 @@
     margin:2%;
 }
 .people{
+    border:2px solid black;
     width:70px;
     height:70px;
-    border-radius: 50%;
-    padding: 10px;
+    border-radius: 50px;
+    display:block;
+    flex-shrink:0;
+    object-fit: cover;
+    margin:3%;
 }
 .b-bar{
     display: flex;
