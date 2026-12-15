@@ -23,11 +23,15 @@
 .mess-box{
     display: flex;
     justify-content: center;
+    align-items: center;
     width:80%;
     margin:2%;
 }
 .people{
+    display:flex;
     border:2px solid black;
+    align-items: center ;
+    justify-content: center;
     width:70px;
     height:70px;
     border-radius: 50px;
@@ -56,6 +60,10 @@
 }
 .name{
     margin: 0;
+}
+.recent{
+    margin-top: 5%;
+    color:gray;
 }
 .compose{
     display: flex;
