@@ -138,7 +138,8 @@ multi-line comment and is also ignored by the browser
 
 // Standard for loop
 const test_scores=[88,94,76,100,82,91]
-for (let i = 0; i<test_scores.length; i++){console.log("Scores:", test_scores[i])}
+for (let i = 0; i<test_scores.length; i++){
+    console.log("Scores:", test_scores[i], '%')}
 let total_scores=0
 let avg_score=0
 for (let i=0; i<test_scores.length; i++){
@@ -146,10 +147,10 @@ for (let i=0; i<test_scores.length; i++){
 }
 avg_score+=(total_scores/test_scores.length)
 
-console.log('total_scores:',total_scores,
-    'Avg Scores:', avg_score
+console.log('total_scores:',total_scores,'%',
+    'Avg Scores:', avg_score,'%'
 )
 let highestScore=0
 for (let i = 0; i<test_scores.length; i++)
     {if (test_scores[i]>highestScore) highestScore=test_scores[i]}
-console.log('Highest Score:',highestScore)
+console.log('Highest Score:',highestScore,"%")
