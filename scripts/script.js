@@ -120,18 +120,36 @@ multi-line comment and is also ignored by the browser
 
 // Arrays=lists in python
 // To get the last index do length-1
-// .push=append
-myPlaylist=['song1','song2','song3','song4']
-console.log(myPlaylist)
-console.log(myPlaylist.length)
-console.log(myPlaylist[0])
-console.log(myPlaylist[2])
-console.log(myPlaylist[myPlaylist.length-1])
-myPlaylist.push('song5')
-myPlaylist.unshift('song0')
-console.log(myPlaylist)
-console.log(myPlaylist.length)
-removed=myPlaylist.pop()
-console.log(removed)
-myPlaylist[1]='new song'
-console.log(myPlaylist)
+// // .push=append
+// myPlaylist=['song1','song2','song3','song4']
+// console.log(myPlaylist)
+// console.log(myPlaylist.length)
+// console.log(myPlaylist[0])
+// console.log(myPlaylist[2])
+// console.log(myPlaylist[myPlaylist.length-1])
+// myPlaylist.push('song5')
+// myPlaylist.unshift('song0')
+// console.log(myPlaylist)
+// console.log(myPlaylist.length)
+// removed=myPlaylist.pop()
+// console.log(removed)
+// myPlaylist[1]='new song'
+// console.log(myPlaylist)
+
+// Standard for loop
+const test_scores=[88,94,76,100,82,91]
+for (let i = 0; i<test_scores.length; i++){console.log("Scores:", test_scores[i])}
+let total_scores=0
+let avg_score=0
+for (let i=0; i<test_scores.length; i++){
+    total_scores+=(test_scores[i])
+}
+avg_score+=(total_scores/test_scores.length)
+
+console.log('total_scores:',total_scores,
+    'Avg Scores:', avg_score
+)
+let highestScore=0
+for (let i = 0; i<test_scores.length; i++)
+    {if (test_scores[i]>highestScore) highestScore=test_scores[i]}
+console.log('Highest Score:',highestScore)
